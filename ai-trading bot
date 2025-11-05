@@ -1,0 +1,7 @@
+# If using command line:
+git clone https://github.com/emmanuelchikweiri6/ai-trading-bot
+cd ai-trading-bot
+# Copy all your files here
+git add .
+git commit -m "Add AI trading bot"
+git push
